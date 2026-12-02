@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f8f5ef">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="南京食单，用当前位置查找 5 公里内的南京四日攻略推荐店。">
+  <meta property="og:title" content="南京食单 · 附近找店">
+  <link rel="icon" href="./pin.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+  <title>南京食单 · 附近找店</title>
+</head>
+<body>
+  <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 9.5c0 5.2-8 11-8 11s-8-5.8-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="9.5" r="2.6"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.6 5-5 2.6 2.6-5 5-2.6Z"/></symbol>
+    <symbol id="i-crosshair" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 1.8v3.1m0 14.2v3.1M1.8 12h3.1m14.2 0h3.1"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m8 5-5 2v13l5-2 7 2 6-2V5l-6 2-7-2Zm0 0v13m7-11v13"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#nearby"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>南京食单</span></a>
+      <nav class="top-nav" aria-label="页面">
+        <a href="#nearby" aria-current="page">附近找店</a>
+        <a href="#guide">四日攻略</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <div id="load-error" class="empty" hidden role="alert"></div>
+    <section id="nearby" aria-labelledby="nearby-title">
+      <header class="intro">
+        <div class="title-line"><h1 id="nearby-title">附近吃什么</h1><span class="radius">5 公里</span></div>
+        <p>从南京四日攻略里，找离你最近的一餐。</p>
+      </header>
+      <section class="location-panel" aria-label="定位方式">
+        <div class="location-state" role="status" aria-live="polite" aria-atomic="true">
+          <span class="location-icon"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg></span>
+          <div>
+            <strong id="location-title">等待定位</strong>
+            <p id="location-detail">授权定位，或先选一个参考点。</p>
+          </div>
+        </div>
+        <div class="location-actions">
+          <div class="select-field">
+            <select id="reference" aria-label="选择参考点" disabled><option value="">选参考点</option></select>
+            <svg class="icon select-icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+          </div>
+          <button id="locate" class="button primary" type="button" disabled>定位找店</button>
+          <button id="stop" class="button outline" type="button" hidden>停止定位</button>
+        </div>
+      </section>
+      <div class="near-layout">
+        <section class="map-panel" aria-labelledby="map-title">
+          <header>
+            <h2 id="map-title">相对位置</h2><span>图钉编号与列表一致</span>
+          </header>
+          <div class="map-plot" id="map-plot">
+            <svg id="map-drawing" aria-hidden="true"></svg>
+            <div id="map-pins"></div>
+            <div class="north" aria-hidden="true"><b>北</b><svg viewBox="0 0 18 20"><path d="M9 1 17 19 9 15 1 19Z" fill="currentColor"/></svg></div>
+            <span id="map-center-label" hidden></span>
+          </div>
+          <div class="map-caption"><span>同心圆 1／3／5 公里</span><span id="map-caption-state">待选择定位方式</span></div>
+        </section>
+        <section class="near-results" aria-labelledby="result-title">
+          <header class="result-header">
+            <div><h2 id="result-title">附近推荐</h2><p id="distance-basis">直线距离 · 由近到远</p></div>
+            <span id="result-count" class="count" hidden></span>
+          </header>
+          <div id="filters" class="filters" aria-label="推荐类型">
+            <button type="button" data-tag="" aria-pressed="true">全部</button>
+            <button type="button" data-tag="必吃" aria-pressed="false">必吃</button>
+            <button type="button" data-tag="顺路" aria-pressed="false">顺路</button>
+            <button type="button" data-tag="备选" aria-pressed="false">备选</button>
+          </div>
+          <div id="results"></div>
+          <div id="empty" class="empty">
+            <h3 id="empty-title">先选定位方式</h3>
+            <p id="empty-copy">选好位置，就能看到 5 公里内的攻略门店。</p>
+            <button id="clear-filter" class="button outline" type="button" hidden>清除筛选</button>
+            <a class="button outline" href="#guide">查看四日攻略</a>
+          </div>
+        </section>
+      </div>
+    </section>
+    <section id="guide" hidden aria-labelledby="guide-title">
+      <header class="intro">
+        <h1 id="guide-title">四日美食攻略</h1>
+        <p>两人同行 · 餐饮及伴手礼预算 ¥600–800／人</p>
+      </header>
+      <nav class="day-nav" id="day-nav" aria-label="按天查看"></nav>
+      <div id="guide-days"></div>
+      <section class="pending" aria-labelledby="pending-title">
+        <h2 id="pending-title">待核实清单</h2><div id="pending-items"></div>
+      </section>
+    </section>
+    <noscript><p class="empty">请在支持 JavaScript 的浏览器中打开南京食单。</p></noscript>
+  </main>
+  <footer class="site-footer shell">
+    <span>位置只在当前网页中计算。</span>
+    <span>营业和价格以门店当天为准。</span>
+  </footer>
+  <dialog class="nav-sheet" id="nav-sheet" aria-labelledby="nav-title">
+    <div class="sheet-header">
+      <h2 id="nav-title">选择地图</h2>
+      <form method="dialog">
+        <button class="close-sheet" type="submit" aria-label="关闭地图选项"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </form>
+    </div>
+    <p id="nav-destination"></p>
+    <p id="nav-address"></p>
+    <div id="map-choices"></div>
+    <p class="sheet-hint">选项按手机系统显示。地图接收目的地，由手机决定是否打开 App。</p>
+  </dialog>
+</body>
+</html>

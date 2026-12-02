@@ -1,0 +1,763 @@
+{
+  "references": [
+    {
+      "id": "xinjiekou",
+      "name": "新街口",
+      "pointLabel": "新街口地铁站",
+      "point": {
+        "lat": 32.041806,
+        "lon": 118.784136,
+        "crs": "GCJ-02"
+      },
+      "source": "https://ditu.amap.com/place/BV10057753"
+    },
+    {
+      "id": "jiming",
+      "name": "鸡鸣寺山门",
+      "pointLabel": "古鸡鸣寺山门",
+      "point": {
+        "lat": 32.060208,
+        "lon": 118.795682,
+        "crs": "GCJ-02"
+      },
+      "source": "https://ditu.amap.com/place/B001900043"
+    },
+    {
+      "id": "qixia",
+      "name": "栖霞山西门",
+      "pointLabel": "栖霞寺西门",
+      "point": {
+        "lat": 32.150495,
+        "lon": 118.954962,
+        "crs": "GCJ-02"
+      },
+      "source": "https://ditu.amap.com/place/B00190CTOP"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "title": "明瓦廊到评事街",
+      "route": "明瓦廊 → 灵谷寺 → 明瓦廊外带 → 评事街",
+      "budget": "¥95–120／人",
+      "note": "买烤鸭带走 → 李记吃锅贴 → 烤鸭当宵夜"
+    },
+    {
+      "day": 2,
+      "title": "从鸡鸣寺吃到秦淮",
+      "route": "鸡鸣寺 → 午餐择一 → 老门东 → 贡院西街",
+      "budget": "¥170–240／人",
+      "note": "寺内百味斋吃素面。午餐在马祥兴、印清、永宝三选一；糖粥藕、赤豆元宵、桂花糖芋苗各买一份，两人分。"
+    },
+    {
+      "day": 3,
+      "title": "后宰门到新街口",
+      "route": "后宰门 → 南博 → 汉中路 → 新街口",
+      "budget": "¥245–315／人",
+      "note": "盐水鸭可做伴手礼。固城湖大闸蟹为应季备选，先核产地和价格。南博普通周一闭馆。"
+    },
+    {
+      "day": 4,
+      "title": "栖霞山午餐与返程",
+      "route": "新街口便携早饭 → 栖霞山午餐 → 取行李返程",
+      "budget": "原预算 ¥40–65／人",
+      "note": "下山可选南炼牛肉馆；千佛斋为景区内备选，供餐当天确认。选牛肉馆时早餐加午饭约 ¥113–118／人，可从总预算调配。"
+    }
+  ],
+  "venues": [
+    {
+      "id": "01",
+      "day": 1,
+      "name": "易记皮肚面（明瓦廊店）",
+      "tag": "必吃",
+      "address": "秦淮区明瓦廊 101–103 号",
+      "point": {
+        "lat": 32.036512,
+        "lon": 118.782978,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "全家福皮肚面",
+      "order": "共享 1 大碗，或各 1 小碗。",
+      "price": "¥20–30／人",
+      "hours": "06:00-22:00（目录）",
+      "note": "明瓦廊还有同品牌门牌，认准 101–103 号。",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://www.amap.com/place/B001907F36"
+        },
+        {
+          "label": "品牌100门店目录",
+          "url": "https://www.cnpp100.com/shop/19805.html"
+        },
+        {
+          "label": "南京本地宝",
+          "url": "https://m.nj.bendibao.com/wangdian/dian/4000252.shtm"
+        }
+      ],
+      "amapPoi": "B001907F36",
+      "quality": "高德分店 POI"
+    },
+    {
+      "id": "02",
+      "day": 1,
+      "name": "灵谷寺斋堂 · 素面",
+      "tag": "顺路",
+      "address": "玄武区陵园路7-3号，灵谷寺内大雄宝殿后",
+      "point": {
+        "lat": 32.055286,
+        "lon": 118.867693,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "寺院",
+      "dishes": "寺院素面",
+      "order": "供餐时共享 1 碗或各 1 小碗；否则景区简餐。",
+      "price": "¥20–35／人",
+      "hours": "11:00-13:00（攻略；供餐待确认）",
+      "note": "大雄宝殿右边找“斋堂”指示，从楼梯下去。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://www.amap.com/place/B001909G6F"
+        },
+        {
+          "label": "南京本地宝：灵谷寺素面馆",
+          "url": "https://m.nj.bendibao.com/xiuxian/75522.shtm?src=amap"
+        },
+        {
+          "label": "南京市中山陵园管理局",
+          "url": "https://zschina.nanjing.gov.cn/lyzx/202604/t20260429_5832351.html"
+        }
+      ],
+      "amapPoi": "B001909G6F",
+      "nearby": false,
+      "pointNote": "灵谷寺景区定位点，斋堂在大雄宝殿后。斋堂入口坐标待核。"
+    },
+    {
+      "id": "03",
+      "day": 1,
+      "name": "金宏兴鸭子店（明瓦廊店）",
+      "tag": "必吃",
+      "address": "秦淮区明瓦廊 5 号 105 室",
+      "point": {
+        "lat": 32.034036,
+        "lon": 118.781902,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "南京红卤烤鸭",
+      "order": "打包 1/4 只，卤汁另装，留作宵夜。",
+      "price": "¥15–25／人",
+      "hours": "07:00-19:00（报道；售完即止）",
+      "note": "售完可能提前收摊。先买烤鸭带走，再去李记吃锅贴。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://www.amap.com/place/B001909J9B"
+        },
+        {
+          "label": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_19353900"
+        },
+        {
+          "label": "去哪儿攻略",
+          "url": "https://touch.go.qunar.com/poi/3220285"
+        }
+      ],
+      "amapPoi": "B001909J9B"
+    },
+    {
+      "id": "04",
+      "day": 1,
+      "name": "李记清真馆（打钉巷店）",
+      "tag": "必吃",
+      "address": "秦淮区评事街打钉巷 1 号",
+      "point": {
+        "lat": 32.0291914,
+        "lon": 118.779762,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "清真牛肉锅贴、牛肉汤",
+      "order": "锅贴 1–2 份、牛肉汤 1 碗，两人分。",
+      "price": "¥20–30／人",
+      "hours": "05:30-19:30（Trip.com）",
+      "note": "优先 19:00 前到。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://www.trip.com/restaurant/china/nanjing/detail/restaurant-11238624/"
+        },
+        {
+          "label": "途牛餐厅目录",
+          "url": "https://m.tuniu.com/restaurant/1806983/"
+        },
+        {
+          "label": "ZUZUCHE地图指南",
+          "url": "https://guides.zuzuche.com/c/p/10000003/t/0/i/1758268255040673"
+        }
+      ],
+      "postedHours": [
+        [
+          "05:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "day": 2,
+      "name": "鸡鸣寺内百味斋素面馆",
+      "tag": "顺路",
+      "address": "玄武区鸡鸣寺路 1 号，寺内山顶一带",
+      "point": {
+        "lat": 32.060208,
+        "lon": 118.795682,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "寺院山门",
+      "dishes": "寺院素面（观音赐福面）",
+      "order": "先分 1 碗观音赐福面，给午饭留量。",
+      "price": "约 ¥28／碗",
+      "hours": "寺内素面馆参考 07:30-17:00；百味斋正餐另有时段",
+      "note": "寺外出口旁的百味斋正餐另有时段；到寺内向素面柜台确认出餐。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://ditu.amap.com/place/B001900043"
+        },
+        {
+          "label": "大众点评门店图片/菜品",
+          "url": "https://www.dianping.com/shop/65426207/photos"
+        },
+        {
+          "label": "南京鸡鸣寺路1号地址",
+          "url": "https://www.celerytalksnj.com/copy-of-nanjing-101"
+        }
+      ],
+      "amapPoi": "B001900043",
+      "nearby": false,
+      "pointNote": "距离和导航对应鸡鸣寺山门。寺内素面馆的独立坐标待核，入内后按指示牌走。"
+    },
+    {
+      "id": "06",
+      "day": 2,
+      "name": "马祥兴菜馆",
+      "tag": "备选",
+      "address": "南京市鼓楼区云南北路32号",
+      "point": {
+        "lat": 32.0664,
+        "lon": 118.779315,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "四大名菜 · 美人肝、凤尾虾、蛋烧卖、松鼠鱼",
+      "order": "点蛋烧卖，再从美人肝和一道时蔬选一份。松鼠鱼整条先问价。",
+      "price": "约 ¥60／人",
+      "hours": "Trip.com 11:00–13:30、17:00–20:30；Tripadvisor 11:00–13:00、17:00–21:00。",
+      "note": "鸡鸣寺后午饭三选一。问正餐开档及蛋烧卖供应。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://www.amap.com/place/B0I3F9YGYP"
+        },
+        {
+          "label": "经营方地址及品牌介绍",
+          "url": "https://www.njgrandgroup.com/goods/show-123.aspx"
+        },
+        {
+          "label": "Trip.com菜单介绍",
+          "url": "https://tw.trip.com/restaurant/china/nanjing/detail/maxiangxing-caiguan-11238576/"
+        },
+        {
+          "label": "Tripadvisor 时段",
+          "url": "https://cn.tripadvisor.com/Restaurant_Review-g294220-d3401229-Reviews-MaXiangXing_CaiGuan-Nanjing_Jiangsu.html"
+        }
+      ],
+      "amapPoi": "B0I3F9YGYP",
+      "phone": "025-83286388"
+    },
+    {
+      "id": "06A",
+      "day": 2,
+      "name": "印清菜馆（东大店）",
+      "tag": "备选",
+      "address": "玄武区成贤街 57-2 号",
+      "point": {
+        "lat": 32.0506677,
+        "lon": 118.7953788,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "番茄牛腩、咸蛋黄豆腐",
+      "order": "两道各点一份，两人配饭共享。",
+      "price": "¥71／人",
+      "hours": "09:00–14:00／16:00–21:00",
+      "postedHours": [
+        [
+          "09:00",
+          "14:00"
+        ],
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "note": "由鸡鸣寺山门步行约 16 分钟。",
+      "checked": "2026-12-02",
+      "quality": "攻略分店地图点，入口小数位未独立复核",
+      "sources": [
+        {
+          "label": "对应分店页",
+          "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/9/155686.html"
+        },
+        {
+          "label": "同址公开 POI",
+          "url": "https://poilist.cn/poi-list-%E7%BE%8E%E9%A3%9F-%E5%8D%97%E4%BA%AC/90/"
+        }
+      ]
+    },
+    {
+      "id": "06B",
+      "day": 2,
+      "name": "永宝小馆（四卫头店）",
+      "tag": "备选",
+      "address": "鼓楼区四卫头 35-2 号",
+      "point": {
+        "lat": 32.0677203,
+        "lon": 118.7686669,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "小炒肉、鱼香肉丝、宫保鸡丁",
+      "order": "两人选一份荤炒、一份青菜。",
+      "price": "约 ¥47／人",
+      "hours": "10:00–14:00／16:30–21:00",
+      "postedHours": [
+        [
+          "10:00",
+          "14:00"
+        ],
+        [
+          "16:30",
+          "21:00"
+        ]
+      ],
+      "note": "离鸡鸣寺直线 2.7 公里，步行约 46 分钟。",
+      "checked": "2026-12-01",
+      "quality": "攻略分店地图点，入口小数位未独立复核",
+      "sources": [
+        {
+          "label": "对应分店页",
+          "url": "https://tw.trip.com/restaurant/china/nanjing/detail/yongbaoxiaoguan-459064/"
+        },
+        {
+          "label": "南京晨报",
+          "url": "https://finance.sina.cn/2026-04-08/detail-inhttnus1817457.d.html?vt=4"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "day": 2,
+      "name": "朱记小郑酥烧饼（老门东店）",
+      "tag": "必吃",
+      "address": "秦淮区新民坊路老门东三条营49号",
+      "point": {
+        "lat": 32.0117244,
+        "lon": 118.7869133,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "鸭油酥烧饼",
+      "order": "趁热买咸口 1 个，两人分。",
+      "price": "¥4–8／人",
+      "hours": "Trip.com 06:00–20:30；城市吧 06:30–20:00。售完看现场。",
+      "note": "49号有多个小吃门面，按“朱记小郑酥”招牌辨认。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://in.trip.com/restaurant/china/nanjing/detail/restaurant-11255858/"
+        },
+        {
+          "label": "大众点评/媒体报道",
+          "url": "https://www.sohu.com/a/225314318_467965"
+        },
+        {
+          "label": "南京小吃报道",
+          "url": "https://www.sohu.com/a/206625476_535464"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "day": 2,
+      "name": "陆氏梅花糕（老门东店）",
+      "tag": "必吃",
+      "address": "南京市秦淮区三条营49号",
+      "point": {
+        "lat": 32.01171,
+        "lon": 118.786553,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "豆沙梅花糕",
+      "order": "豆沙口味 1 个，两人分。",
+      "price": "¥5–8／人",
+      "hours": "09:00-21:30（携程）",
+      "note": "与朱记同一街巷的49号，见两块不同招牌。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://www.amap.com/place/B0KDFL9V21"
+        },
+        {
+          "label": "媒体报道及营业时间",
+          "url": "https://www.sohu.com/a/428143568_636394"
+        },
+        {
+          "label": "携程陆氏梅花糕老门东店",
+          "url": "https://gs.ctrip.com/html5/you/foods/nanjing9/15486745.html"
+        }
+      ],
+      "amapPoi": "B0KDFL9V21",
+      "postedHours": [
+        [
+          "09:00",
+          "21:30"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "day": 2,
+      "name": "蓝老大糖粥藕（老门东·箍桶巷店）",
+      "tag": "必吃",
+      "address": "秦淮区老门东三条营 49-3 号",
+      "point": {
+        "lat": 32.011751,
+        "lon": 118.78689,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "糖粥藕",
+      "order": "糖粥藕 1 碗共享；元宵与糖芋苗留给莲湖。",
+      "price": "¥6–12／人",
+      "hours": "分店独立时段未核实",
+      "note": "双塘路店时段不适用于三条营店。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://ditu.amap.com/place/B0FFFDRA6O"
+        },
+        {
+          "label": "大众点评门店照片及菜品分类",
+          "url": "https://www.dianping.com/shop/l8HFi6HbJvSI40DL/photos?pg=1"
+        },
+        {
+          "label": "蓝老大地址与招牌菜",
+          "url": "https://m.cnpp100.com/shop/19811.html"
+        }
+      ],
+      "amapPoi": "B0FFFDRA6O"
+    },
+    {
+      "id": "10",
+      "day": 2,
+      "name": "奇芳阁（贡院西街店）",
+      "tag": "必吃",
+      "address": "秦淮区夫子庙贡院西街 12 号",
+      "point": {
+        "lat": 32.02054,
+        "lon": 118.790108,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "秦淮名点 · 麻油素干丝、什锦菜包",
+      "order": "干丝 1 份、菜包 2 个，分着吃。",
+      "price": "¥20–35／人",
+      "hours": "分店时段未核实",
+      "note": "店里也有鸭油酥烧饼，同行已经吃过可不重复点。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://www.amap.com/place/B0FFFXY1WH"
+        },
+        {
+          "label": "商务部老字号数字博物馆",
+          "url": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/f6caeae42d474cccb1c362dde09a2cfb"
+        },
+        {
+          "label": "南京市地方志工作办公室",
+          "url": "https://dfz.nanjing.gov.cn/gzdt/202607/t20260702_5869824.html"
+        }
+      ],
+      "amapPoi": "B0FFFXY1WH"
+    },
+    {
+      "id": "11",
+      "day": 2,
+      "name": "清真莲湖糕团店（贡院西街店）",
+      "tag": "必吃",
+      "address": "秦淮区贡院西街24号（高德）；地方志照片来源列26号",
+      "point": {
+        "lat": 32.021032,
+        "lon": 118.789581,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "赤豆元宵、桂花糖芋苗",
+      "order": "两样各 1 碗共享。还吃得下再分 1 份五色小糕。",
+      "price": "¥12–22／人",
+      "hours": "Trip.com 09:00–22:30，其他目录有差异。",
+      "note": "24/26号记录有冲突；到同街中段认“莲湖糕团”堂食招牌。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://www.amap.com/place/B0019072AN"
+        },
+        {
+          "label": "南京市地方志工作办公室",
+          "url": "https://dfz.nanjing.gov.cn/gzdt/202404/t20240429_4655828.html"
+        },
+        {
+          "label": "途牛门店信息",
+          "url": "https://m.tuniu.com/restaurant/1800672/"
+        }
+      ],
+      "amapPoi": "B0019072AN"
+    },
+    {
+      "id": "12",
+      "day": 3,
+      "name": "鸡鸣汤包（后宰门店）",
+      "tag": "必吃",
+      "address": "玄武区后宰门街25号",
+      "point": {
+        "lat": 32.0450117,
+        "lon": 118.8210849,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "鸡汁汤包、鸭血粉丝汤",
+      "order": "1 笼汤包共享，粉丝汤各 1 碗。",
+      "price": "¥25–40／人",
+      "hours": "06:00-24:00（Trip.com 页面数据）",
+      "note": "认准后宰门街25号；勿与湖南路总店混淆。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://hk.trip.com/restaurant/china/nanjing/detail/restaurant-45456982/"
+        },
+        {
+          "label": "携程具体分店",
+          "url": "https://you.ctrip.com/food/nanjing9/20610074-dianping.html"
+        }
+      ],
+      "postedHours": [
+        [
+          "06:00",
+          "24:00"
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "day": 3,
+      "name": "南京博物院 · 馆内餐饮区",
+      "tag": "顺路",
+      "address": "玄武区中山东路321号，南京博物院内",
+      "point": {
+        "lat": 32.040802,
+        "lon": 118.825064,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "博物院",
+      "dishes": "简餐 / 轻食",
+      "order": "简餐共享或各选一小份，给晚餐留量。",
+      "price": "¥20–35／人",
+      "hours": "馆方常规周二至周日 09:00–17:00，普通周一闭馆。餐饮柜台时段待核。",
+      "note": "原攻略为供餐区域，未指定门店。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://www.amap.com/place/B001907TGR"
+        },
+        {
+          "label": "南京博物院参观页",
+          "url": "https://www.njmuseum.org.cn/zh/visitIndex"
+        },
+        {
+          "label": "南京博物院年报",
+          "url": "https://www.njmuseum.org.cn/files/nb/news/files/2025/03/19/1d8a6413ecde1fcc406ea74d7404fc72.pdf#page=62"
+        },
+        {
+          "label": "南京博物院官方开放时间",
+          "url": "https://www.njmuseum.com/en/collection"
+        }
+      ],
+      "amapPoi": "B001907TGR",
+      "nearby": false,
+      "pointNote": "南京博物院馆区点。原攻略未指定独立餐饮柜台。南博常规周一闭馆，开放以馆方公告为准。"
+    },
+    {
+      "id": "14",
+      "day": 3,
+      "name": "韩复兴（汉中路店）",
+      "tag": "必吃",
+      "address": "汉中路254号，金丝利喜来登对面、金鹏大厦旁",
+      "point": {
+        "lat": 32.0428671,
+        "lon": 118.7707708,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "南京盐水鸭",
+      "order": "鲜切少量共享；伴手礼选有保藏标识的包装。",
+      "price": "¥50–100／人",
+      "hours": "分店时段未核实 · 18795868588",
+      "note": "认准汉中路254号分店。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://you.ctrip.com/food/ctripyouyoustar9/15492815.html"
+        },
+        {
+          "label": "清真网同址分店",
+          "url": "https://www.qingzhen.com/77315.html"
+        },
+        {
+          "label": "同址历史报道",
+          "url": "https://www.sohu.com/a/256573555_349961"
+        }
+      ],
+      "phone": "18795868588"
+    },
+    {
+      "id": "15",
+      "day": 3,
+      "name": "寻魏·金陵十二菜（新街口店）",
+      "tag": "必吃",
+      "address": "鼓楼区大锏银巷17号，艺术金陵文创园博乐楼1楼",
+      "point": {
+        "lat": 32.0449179,
+        "lon": 118.7777889,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "金陵明月炖生敲、清汤狮子头",
+      "order": "炖生敲 1 份、狮子头 1–2 份共享，先问份量。",
+      "price": "¥80–140／人",
+      "hours": "该分店完整时段未核实 · 025-57605577",
+      "note": "从文创园进，认博乐楼1楼；炖生敲的具体主料请问店员。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://you.ctrip.com/food/nanjing9/150105356-dianping.html"
+        },
+        {
+          "label": "园区地址",
+          "url": "https://www.zjmtcn.com/zjxx/sheying/263309.html"
+        }
+      ],
+      "phone": "025-57605577"
+    },
+    {
+      "id": "16A",
+      "day": 4,
+      "name": "贵州苗乡牛肉馆（南炼）",
+      "tag": "顺路",
+      "address": "栖霞区纬四路石油三村 2-6 号",
+      "point": {
+        "lat": 32.151838,
+        "lon": 118.9317246,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "清汤带皮牛肉、牛舌",
+      "order": "两人先点小份带皮牛肉和白萝卜。",
+      "price": "¥103／人",
+      "hours": "08:00–22:00（平台时段）；出山前可电话确认午市。",
+      "postedHours": [
+        [
+          "08:00",
+          "22:00"
+        ]
+      ],
+      "note": "南炼生活区分店。从栖霞寺西门到店路网约 4.3 公里，驾车约 7 分钟；实际交通由高德计算。",
+      "checked": "2026-12-02",
+      "quality": "攻略分店地图点，入口小数位未独立复核",
+      "sources": [
+        {
+          "label": "对应分店页",
+          "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/2062/5101474.html"
+        },
+        {
+          "label": "Trip.com 复核门牌",
+          "url": "https://hk.trip.com/restaurant/china/nanjing/detail/restaurant-11250828/"
+        }
+      ],
+      "phone": "14751099866"
+    },
+    {
+      "id": "16",
+      "day": 4,
+      "name": "千佛斋素菜馆（栖霞寺）",
+      "tag": "备选",
+      "address": "栖霞区栖霞街84号栖霞寺内；景区索引亦列88号",
+      "point": {
+        "lat": 32.1524485,
+        "lon": 118.9585128,
+        "crs": "GCJ-02"
+      },
+      "pointKind": "门店",
+      "dishes": "寺院斋菜、什锦平安面（有供应时）",
+      "order": "有供应时两人先分一份斋菜，或各点一小碗素面。",
+      "price": "¥25–50／人",
+      "hours": "去哪儿攻略列 10:00–15:00；360 地图标暂停。当天供餐待确认。",
+      "note": "景区内备选。若当天有供餐，两人可先分 1 份斋菜。",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "定位来源",
+          "url": "https://you.ctrip.com/food/9/424952.html"
+        },
+        {
+          "label": "360地图",
+          "url": "https://map.360.cn/shenghuo/detail?pguid=06052d92577f1967&src=pc_shenbian"
+        },
+        {
+          "label": "Tripadvisor",
+          "url": "https://cn.tripadvisor.com/Restaurant_Review-g294220-d3402563-Reviews-QianFo_Zhai_Su_CaiGuan-Nanjing_Jiangsu.html"
+        },
+        {
+          "label": "去哪儿供餐线索",
+          "url": "https://travelnews.qunar.com/qa_strategy/nanjing-qixiashan-red-leaf-day-hike-photo-route"
+        }
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "name": "如意家常菜",
+      "day": 4,
+      "note": "栖霞街工商银行旁第二家为攻略线索。缺可独立核对的门牌、分店坐标、时段和价格。"
+    }
+  ]
+}
